@@ -70,6 +70,13 @@ MeshThing is designed for the Car Thing's touchscreen, rotary knob, and physical
   - **Environment**
   - **Air quality**
   - **Traceroute**
+
+  ![Node details](images/node-detail.png)
+
+- Request **Traceroute** to see the latest route and per-hop SNR both ways; replies update the panel live.
+
+  ![Traceroute response](images/traceroute.png)
+
 - **Back** returns to the node list.
 
 ## Node map
